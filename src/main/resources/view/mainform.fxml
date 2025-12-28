@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.layout.Pane?>
+
+
+<?import com.sun.javafx.scene.control.ContextMenuContent.MenuBox?>
+<?import javafx.scene.control.MenuItem?>
+<Pane fx:controller="foroosh.controller.Maincontroller" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <MenuBar layoutY="2.0">
+        <menus>
+          <Menu fx:id="menuCustomer" mnemonicParsing="false" text="customer" >
+              <items>
+                  <MenuItem mnemonicParsing="false" text="show customer form" />
+              </items>
+          </Menu>
+          <Menu fx:id="menuProduct" mnemonicParsing="false" text="product" >
+              <items>
+                  <MenuItem mnemonicParsing="false" text="show product form" />
+              </items>
+          </Menu>
+            <Menu fx:id="menuOrder" mnemonicParsing="false" text="order" >
+                <items>
+                    <MenuItem mnemonicParsing="false" text="show oreder form" />
+                </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+   </children>
+</Pane>
